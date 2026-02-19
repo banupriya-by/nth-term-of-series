@@ -11,6 +11,17 @@ public class Main {
         return new int[]{-1};
     }
 
+//    Or without using array
+
+    static int term(int n) {
+
+        int ans = 0;
+        for (int i = 1; i <= n; i++)
+            ans += i;
+
+        return ans;
+    }
+
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
@@ -31,5 +42,11 @@ public class Main {
 
         int[] result = main.nthTerm(arr, target);
         System.out.println(result[0]);
+
+//        using static method
+
+        System.out.println("Enter the target value : ");
+        int m = scanner.nextInt();
+        System.out.println(term(m));
     }
 }
